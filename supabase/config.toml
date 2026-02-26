@@ -1,0 +1,4 @@
+project_id = "xjdcoaayqxyuebwuavbr"
+
+[functions.generate-pitch]
+verify_jwt = false
